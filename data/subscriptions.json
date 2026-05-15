@@ -1,0 +1,23 @@
+[
+  {
+    "id": "gold",
+    "name": "Gold Plan",
+    "price": 50,
+    "duration_days": 30,
+    "description": "Full access to all premium features for 30 days"
+  },
+  {
+    "id": "silver",
+    "name": "Silver Plan",
+    "price": 30,
+    "duration_days": 15,
+    "description": "Access to selected premium features for 15 days"
+  },
+  {
+    "id": "bronze",
+    "name": "Bronze Plan",
+    "price": 10,
+    "duration_days": 7,
+    "description": "Basic access for 7 days"
+  }
+]

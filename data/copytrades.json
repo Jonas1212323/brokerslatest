@@ -1,0 +1,482 @@
+[
+  {
+    "id": 1,
+    "name": "John Doe",
+    "expertise": "Stock Market",
+    "market_type": "Equities",
+    "experience": "10 years",
+    "followers": 233,
+    "ratings": 4.5,
+    "trading_info": {
+      "win_rate": "75%",
+      "total_return": "15% monthly",
+      "total_trades": "Medium",
+      "equity": "$500,000"
+    },
+    "min_investment": 1000
+  },
+  {
+    "id": 2,
+    "name": "Jane Smith",
+    "expertise": "Forex",
+    "market_type": "Currency Pairs",
+    "experience": "8 years",
+    "followers": 540,
+    "ratings": 4.7,
+    "trading_info": {
+      "win_rate": "78%",
+      "total_return": "18% monthly",
+      "total_trades": "High",
+      "equity": "$750,000"
+    },
+    "min_investment": 1500
+  },
+  {
+    "id": 3,
+    "name": "Michael Brown",
+    "expertise": "Crypto",
+    "market_type": "Digital Assets",
+    "experience": "6 years",
+    "followers": 1200,
+    "ratings": 4.6,
+    "trading_info": {
+      "win_rate": "70%",
+      "total_return": "25% monthly",
+      "total_trades": "High",
+      "equity": "$1,200,000"
+    },
+    "min_investment": 2000
+  },
+  {
+    "id": 4,
+    "name": "Emily Davis",
+    "expertise": "Commodities",
+    "market_type": "Futures",
+    "experience": "9 years",
+    "followers": 410,
+    "ratings": 4.4,
+    "trading_info": {
+      "win_rate": "72%",
+      "total_return": "14% monthly",
+      "total_trades": "Medium",
+      "equity": "$430,000"
+    },
+    "min_investment": 1200
+  },
+  {
+    "id": 5,
+    "name": "Chris Wilson",
+    "expertise": "Stock Market",
+    "market_type": "Equities",
+    "experience": "12 years",
+    "followers": 890,
+    "ratings": 4.8,
+    "trading_info": {
+      "win_rate": "80%",
+      "total_return": "20% monthly",
+      "total_trades": "High",
+      "equity": "$2,000,000"
+    },
+    "min_investment": 3000
+  },
+  {
+    "id": 6,
+    "name": "Sophia Taylor",
+    "expertise": "Forex",
+    "market_type": "Currency Pairs",
+    "experience": "7 years",
+    "followers": 320,
+    "ratings": 4.3,
+    "trading_info": {
+      "win_rate": "68%",
+      "total_return": "12% monthly",
+      "total_trades": "Medium",
+      "equity": "$350,000"
+    },
+    "min_investment": 1000
+  },
+  {
+    "id": 7,
+    "name": "Daniel Anderson",
+    "expertise": "Crypto",
+    "market_type": "Altcoins",
+    "experience": "5 years",
+    "followers": 1500,
+    "ratings": 4.6,
+    "trading_info": {
+      "win_rate": "73%",
+      "total_return": "30% monthly",
+      "total_trades": "High",
+      "equity": "$900,000"
+    },
+    "min_investment": 2500
+  },
+  {
+    "id": 8,
+    "name": "Olivia Thomas",
+    "expertise": "Commodities",
+    "market_type": "Metals",
+    "experience": "11 years",
+    "followers": 275,
+    "ratings": 4.2,
+    "trading_info": {
+      "win_rate": "69%",
+      "total_return": "13% monthly",
+      "total_trades": "Low",
+      "equity": "$300,000"
+    },
+    "min_investment": 900
+  },
+  {
+    "id": 9,
+    "name": "James Jackson",
+    "expertise": "Stock Market",
+    "market_type": "Equities",
+    "experience": "14 years",
+    "followers": 980,
+    "ratings": 4.9,
+    "trading_info": {
+      "win_rate": "82%",
+      "total_return": "22% monthly",
+      "total_trades": "High",
+      "equity": "$3,000,000"
+    },
+    "min_investment": 5000
+  },
+  {
+    "id": 10,
+    "name": "Ava White",
+    "expertise": "Forex",
+    "market_type": "Currency Pairs",
+    "experience": "6 years",
+    "followers": 430,
+    "ratings": 4.4,
+    "trading_info": {
+      "win_rate": "71%",
+      "total_return": "16% monthly",
+      "total_trades": "Medium",
+      "equity": "$600,000"
+    },
+    "min_investment": 1300
+  },
+  {
+    "id": 11,
+    "name": "William Harris",
+    "expertise": "Crypto",
+    "market_type": "DeFi",
+    "experience": "4 years",
+    "followers": 2100,
+    "ratings": 4.5,
+    "trading_info": {
+      "win_rate": "74%",
+      "total_return": "35% monthly",
+      "total_trades": "High",
+      "equity": "$1,500,000"
+    },
+    "min_investment": 3000
+  },
+  {
+    "id": 12,
+    "name": "Isabella Martin",
+    "expertise": "Commodities",
+    "market_type": "Energy",
+    "experience": "10 years",
+    "followers": 360,
+    "ratings": 4.3,
+    "trading_info": {
+      "win_rate": "70%",
+      "total_return": "15% monthly",
+      "total_trades": "Medium",
+      "equity": "$420,000"
+    },
+    "min_investment": 1100
+  },
+  {
+    "id": 13,
+    "name": "Benjamin Thompson",
+    "expertise": "Stock Market",
+    "market_type": "Equities",
+    "experience": "9 years",
+    "followers": 620,
+    "ratings": 4.6,
+    "trading_info": {
+      "win_rate": "76%",
+      "total_return": "18% monthly",
+      "total_trades": "Medium",
+      "equity": "$800,000"
+    },
+    "min_investment": 2000
+  },
+  {
+    "id": 14,
+    "name": "Mia Garcia",
+    "expertise": "Forex",
+    "market_type": "Currency Pairs",
+    "experience": "7 years",
+    "followers": 510,
+    "ratings": 4.5,
+    "trading_info": {
+      "win_rate": "73%",
+      "total_return": "17% monthly",
+      "total_trades": "High",
+      "equity": "$700,000"
+    },
+    "min_investment": 1500
+  },
+  {
+    "id": 15,
+    "name": "Lucas Martinez",
+    "expertise": "Crypto",
+    "market_type": "NFTs",
+    "experience": "5 years",
+    "followers": 1750,
+    "ratings": 4.7,
+    "trading_info": {
+      "win_rate": "77%",
+      "total_return": "28% monthly",
+      "total_trades": "High",
+      "equity": "$1,100,000"
+    },
+    "min_investment": 2500
+  },
+  {
+    "id": 16,
+    "name": "Charlotte Robinson",
+    "expertise": "Commodities",
+    "market_type": "Agriculture",
+    "experience": "12 years",
+    "followers": 290,
+    "ratings": 4.3,
+    "trading_info": {
+      "win_rate": "71%",
+      "total_return": "14% monthly",
+      "total_trades": "Low",
+      "equity": "$380,000"
+    },
+    "min_investment": 1000
+  },
+  {
+    "id": 17,
+    "name": "Henry Clark",
+    "expertise": "Stock Market",
+    "market_type": "Equities",
+    "experience": "15 years",
+    "followers": 1020,
+    "ratings": 4.9,
+    "trading_info": {
+      "win_rate": "83%",
+      "total_return": "24% monthly",
+      "total_trades": "High",
+      "equity": "$3,500,000"
+    },
+    "min_investment": 6000
+  },
+  {
+    "id": 18,
+    "name": "Amelia Rodriguez",
+    "expertise": "Forex",
+    "market_type": "Currency Pairs",
+    "experience": "8 years",
+    "followers": 470,
+    "ratings": 4.4,
+    "trading_info": {
+      "win_rate": "72%",
+      "total_return": "16% monthly",
+      "total_trades": "Medium",
+      "equity": "$650,000"
+    },
+    "min_investment": 1400
+  },
+  {
+    "id": 19,
+    "name": "Ethan Lewis",
+    "expertise": "Crypto",
+    "market_type": "Altcoins",
+    "experience": "6 years",
+    "followers": 1600,
+    "ratings": 4.6,
+    "trading_info": {
+      "win_rate": "75%",
+      "total_return": "32% monthly",
+      "total_trades": "High",
+      "equity": "$1,300,000"
+    },
+    "min_investment": 2800
+  },
+  {
+    "id": 20,
+    "name": "Harper Lee",
+    "expertise": "Commodities",
+    "market_type": "Metals",
+    "experience": "9 years",
+    "followers": 340,
+    "ratings": 4.2,
+    "trading_info": {
+      "win_rate": "69%",
+      "total_return": "13% monthly",
+      "total_trades": "Low",
+      "equity": "$360,000"
+    },
+    "min_investment": 950
+  },
+  {
+    "id": 21,
+    "name": "Alexander Walker",
+    "expertise": "Stock Market",
+    "market_type": "Equities",
+    "experience": "11 years",
+    "followers": 780,
+    "ratings": 4.7,
+    "trading_info": {
+      "win_rate": "79%",
+      "total_return": "21% monthly",
+      "total_trades": "High",
+      "equity": "$1,800,000"
+    },
+    "min_investment": 3500
+  },
+  {
+    "id": 22,
+    "name": "Ella Hall",
+    "expertise": "Forex",
+    "market_type": "Currency Pairs",
+    "experience": "6 years",
+    "followers": 390,
+    "ratings": 4.3,
+    "trading_info": {
+      "win_rate": "70%",
+      "total_return": "15% monthly",
+      "total_trades": "Medium",
+      "equity": "$500,000"
+    },
+    "min_investment": 1200
+  },
+  {
+    "id": 23,
+    "name": "Sebastian Allen",
+    "expertise": "Crypto",
+    "market_type": "DeFi",
+    "experience": "5 years",
+    "followers": 1900,
+    "ratings": 4.6,
+    "trading_info": {
+      "win_rate": "76%",
+      "total_return": "29% monthly",
+      "total_trades": "High",
+      "equity": "$1,400,000"
+    },
+    "min_investment": 2700
+  },
+  {
+    "id": 24,
+    "name": "Scarlett Young",
+    "expertise": "Commodities",
+    "market_type": "Energy",
+    "experience": "10 years",
+    "followers": 310,
+    "ratings": 4.3,
+    "trading_info": {
+      "win_rate": "71%",
+      "total_return": "14% monthly",
+      "total_trades": "Medium",
+      "equity": "$390,000"
+    },
+    "min_investment": 1000
+  },
+  {
+    "id": 25,
+    "name": "David King",
+    "expertise": "Stock Market",
+    "market_type": "Equities",
+    "experience": "13 years",
+    "followers": 860,
+    "ratings": 4.8,
+    "trading_info": {
+      "win_rate": "81%",
+      "total_return": "23% monthly",
+      "total_trades": "High",
+      "equity": "$2,200,000"
+    },
+    "min_investment": 4000
+  },
+  {
+    "id": 26,
+    "name": "Grace Wright",
+    "expertise": "Forex",
+    "market_type": "Currency Pairs",
+    "experience": "7 years",
+    "followers": 450,
+    "ratings": 4.4,
+    "trading_info": {
+      "win_rate": "72%",
+      "total_return": "17% monthly",
+      "total_trades": "Medium",
+      "equity": "$620,000"
+    },
+    "min_investment": 1400
+  },
+  {
+    "id": 27,
+    "name": "Joseph Scott",
+    "expertise": "Crypto",
+    "market_type": "Altcoins",
+    "experience": "6 years",
+    "followers": 1700,
+    "ratings": 4.5,
+    "trading_info": {
+      "win_rate": "74%",
+      "total_return": "31% monthly",
+      "total_trades": "High",
+      "equity": "$1,250,000"
+    },
+    "min_investment": 2600
+  },
+  {
+    "id": 28,
+    "name": "Lily Green",
+    "expertise": "Commodities",
+    "market_type": "Agriculture",
+    "experience": "8 years",
+    "followers": 280,
+    "ratings": 4.2,
+    "trading_info": {
+      "win_rate": "68%",
+      "total_return": "12% monthly",
+      "total_trades": "Low",
+      "equity": "$310,000"
+    },
+    "min_investment": 900
+  },
+  {
+    "id": 29,
+    "name": "Matthew Adams",
+    "expertise": "Stock Market",
+    "market_type": "Equities",
+    "experience": "10 years",
+    "followers": 720,
+    "ratings": 4.6,
+    "trading_info": {
+      "win_rate": "77%",
+      "total_return": "19% monthly",
+      "total_trades": "Medium",
+      "equity": "$950,000"
+    },
+    "min_investment": 2200
+  },
+  {
+    "id": 30,
+    "name": "Zoe Baker",
+    "expertise": "Forex",
+    "market_type": "Currency Pairs",
+    "experience": "5 years",
+    "followers": 360,
+    "ratings": 4.3,
+    "trading_info": {
+      "win_rate": "69%",
+      "total_return": "14% monthly",
+      "total_trades": "Medium",
+      "equity": "$480,000"
+    },
+    "min_investment": 1100
+  }
+]

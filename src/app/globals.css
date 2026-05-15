@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+/* Custom Scrollbar Styling */
+@layer base {
+  /* For Chrome, Safari, and Edge */
+  ::-webkit-scrollbar {
+    width: 6px; /* Slimmer for a cleaner look */
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #020617; /* Matches your bg-[#020617] */
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #1e293b; /* slate-800 */
+    border-radius: 10px;
+    transition: all 0.3s ease;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #2563eb; /* blue-600 accent on hover */
+  }
+
+  /* For Firefox */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #1e293b #020617;
+  }
+}

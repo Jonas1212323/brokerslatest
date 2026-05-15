@@ -1,0 +1,52 @@
+[
+    {
+        "id": 1,
+        "name": "Standard Plan",
+        "expected_return": 100,
+        "date": "2023-01-15",
+        "min_investment": 2000,
+        "max_investment": 7000,
+        "return_rate": "100% monthly",
+        "duration": "1 Week"
+    },
+    {
+        "id": 2,
+        "name": "Premium Plan",
+        "expected_return": 150,
+        "date": "2023-02-01",
+        "min_investment": 5000,
+        "max_investment": 15000,
+        "return_rate": "150% monthly",
+        "duration": "2 Weeks"
+    },
+    {
+        "id": 3,
+        "name": "Gold Plan",
+        "expected_return": 200,
+        "date": "2023-03-10",
+        "min_investment": 10000,
+        "max_investment": 30000,
+        "return_rate": "200% monthly",
+        "duration": "1 Month"
+    },
+    {
+        "id": 4,
+        "name": "Silver Plan",
+        "expected_return": 80,
+        "date": "2023-04-05",
+        "min_investment": 1000,
+        "max_investment": 5000,
+        "return_rate": "80% monthly",
+        "duration": "1 Week"
+    },
+    {
+        "id": 5,
+        "name": "Platinum Plan",
+        "expected_return": 250,
+        "date": "2023-05-20",
+        "min_investment": 20000,
+        "max_investment": 50000,
+        "return_rate": "250% monthly",
+        "duration": "2 Months"
+    }
+]
